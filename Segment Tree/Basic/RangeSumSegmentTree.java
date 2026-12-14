@@ -1,3 +1,4 @@
+package Basic;
 public class RangeSumSegmentTree {
 
     private final long[] tree;
